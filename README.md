@@ -102,16 +102,6 @@ desplazamiento y modo compacto. Los tamaños se ajustan a la pantalla actual. Se
 - Las áreas táctiles son amplias.
 - El ajuste «Modo de accesibilidad» aumenta el texto, el contraste y el tamaño de los controles.
 
-### Capturas pendientes
-
-Todavía no hay capturas en el repositorio. Conviene añadir capturas reales (sin maquetas) de:
-
-- la ficha de personaje, ancha y en modo compacto;
-- el diálogo de tirada y un resultado en el chat;
-- una ficha de monstruo con desafíos;
-- la barra de Suspense con reservas rápidas;
-- el tracker de combate.
-
 ## Instalación
 
 Instala desde **Configuración → Sistemas de juego → Instalar sistema**, con esta URL de manifiesto:
@@ -123,8 +113,8 @@ https://github.com/ManuRomera/grimwild-es/releases/latest/download/system.json
 Cada versión se publica como *release* de GitHub, con su `system.json` y su `grimwild.zip`, así que Foundry avisa de
 las actualizaciones y las instala desde su gestor de sistemas.
 
-**Si el repositorio es privado**, Foundry no puede descargar el manifiesto ni el zip, porque no se autentica en GitHub.
-En ese caso, descarga `grimwild.zip` de la release y descomprímelo en `FoundryVTT/Data/systems/grimwild`.
+**Para instalarlo a mano**, descarga `grimwild.zip` de la [última versión](https://github.com/ManuRomera/grimwild-es/releases/latest)
+y descomprímelo en `FoundryVTT/Data/systems/grimwild`.
 
 Si ya tienes instalado el Grimwild oficial, **esta versión lo sustituye**: haz copia de tus mundos antes.
 
