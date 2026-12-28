@@ -168,8 +168,7 @@ export class GrimwildChatMessage extends ChatMessage {
 				game.socket.emit("system.grimwild", {
 					type: "updateMessage",
 					flag: "grimwild.sparkTaken",
-					message: this.id,
-					data: sparkTakenArray
+					message: this.id
 				});
 			}
 		}
@@ -236,8 +235,7 @@ export class GrimwildChatMessage extends ChatMessage {
 			game.socket.emit("system.grimwild", {
 				type: "updateMessage",
 				flag: "grimwild.damageTaken",
-				message: this.id,
-				data: damageTakenArray
+				message: this.id
 			});
 		}
 	}

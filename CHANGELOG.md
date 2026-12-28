@@ -1,5 +1,9 @@
 # Cambios
 
+## 0.5.3-es.4
+
+- **Los permisos de la mesa ya no se pueden saltar.** Al cobrar chispa o aplicar daño desde el chat, cada jugador solo puede apuntarse a sí mismo.
+
 ## 0.5.3-es.3
 
 - **Creación de personajes**:

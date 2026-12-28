@@ -2,14 +2,14 @@
   "id": "grimwild",
   "title": "Grimwild (castellano no oficial)",
   "description": "Traducción no oficial al castellano del sistema Grimwild para FoundryVTT. Grimwild no es propiedad de este repositorio.",
-  "version": "0.5.3-es.3",
+  "version": "0.5.3-es.4",
   "compatibility": {
     "minimum": "13",
     "verified": "13.351",
     "maximum": "13"
   },
   "manifest": "https://github.com/ManuRomera/grimwild-es/releases/latest/download/system.json",
-  "download": "https://github.com/ManuRomera/grimwild-es/releases/download/v0.5.3-es.3/grimwild.zip",
+  "download": "https://github.com/ManuRomera/grimwild-es/releases/download/v0.5.3-es.4/grimwild.zip",
   "authors": [
     {
       "name": "Asacolips",

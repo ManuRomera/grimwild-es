@@ -303,17 +303,16 @@ Hooks.once("ready", function () {
 	Hooks.on("hotbarDrop", (bar, data, slot) => createDocMacro(data, slot));
 
 	// Handle sockets.
-	game.socket.on("system.grimwild", (options) => {
+	// `senderId` lo pone el servidor de Foundry. Un jugador solo puede apuntarse a sí mismo en estas dos listas.
+	game.socket.on("system.grimwild", (options, senderId) => {
 		// Limit to the active GM.
-		if (game.users.activeGM.id === game.user.id) {
+		if (game.users.activeGM?.isSelf && game.users.get(senderId)) {
 			// Handle the updateMessage type.
-			if (options.type === "updateMessage") {
-				if (options.flag && options.data) {
-					const message = game.messages.get(options.message);
-					if (message) {
-						const [scope, key] = options.flag.split(".");
-						message.setFlag(scope, key, options.data);
-					}
+			if (options?.type === "updateMessage" && ["grimwild.sparkTaken", "grimwild.damageTaken"].includes(options.flag)) {
+				const message = game.messages.get(options.message);
+				if (message) {
+					const key = options.flag.split(".")[1];
+					message.setFlag("grimwild", key, [...new Set([...(message.getFlag("grimwild", key) ?? []), senderId])]);
 				}
 			}
 		}

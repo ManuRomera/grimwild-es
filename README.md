@@ -22,7 +22,7 @@ sus compendios, logotipos, texturas ni demás recursos. Es una localización der
 > **Sustituye al sistema original.** Conserva el identificador `grimwild` para que funcionen las referencias internas de
 > los compendios (`Compendium.grimwild…`) y los mundos ya creados. No se puede instalar a la vez que el Grimwild oficial.
 
-- Versión: **0.5.3-es.3** (basada en Grimwild 0.5.3 para Foundry). Historial en [CHANGELOG.md](CHANGELOG.md).
+- Versión: **0.5.3-es.4** (basada en Grimwild 0.5.3 para Foundry). Historial en [CHANGELOG.md](CHANGELOG.md).
 - Foundry VTT: **v13** (verificado en 13.351). No es compatible con v14.
 
 ## Así se ve
